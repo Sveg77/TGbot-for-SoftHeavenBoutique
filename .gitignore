@@ -1,0 +1,28 @@
+# Секреты и локальная конфигурация
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+
+# Логи и дампы (могут содержать переписку пользователей)
+*.log
+logs/
+
+# IDE / ОС
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# Сборка / артефакты
+dist/
+build/
+*.egg-info/
